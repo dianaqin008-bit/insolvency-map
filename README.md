@@ -10,16 +10,9 @@ Where is household credit stress building, and how far does it lag interest rate
 
 ## Findings
 
-<!-- TODO(you): this section is the point of the project. Replace it with two or
-three things you found, in your own words. Places to look:
-  - Which provinces are above the Canada bar in the ranking, and which moved
-    most over the last year (the numbers are in "Results from the first run").
-  - The top panel around 2009 and 2020-21. What happened to insolvencies, and
-    what was the policy rate doing at the same time?
-  - The lag chart. Is +0.08 a strong or a weak correlation? What does that say
-    about using the policy rate alone to predict insolvencies? -->
-
-_To be written._
+- Canada had 350.1 consumer insolvencies per 100,000 residents in the 12 months to October 2026, up 4.4% from a year earlier. 78% of them were proposals, where the person repays part of the debt, and not bankruptcies.
+- The highest rates are in Atlantic Canada: Newfoundland and Labrador 445.9, New Brunswick 401.6 and Nova Scotia 399.7. The lowest is Manitoba at 275.0. The fastest growth is somewhere else: British Columbia (+8.9%) and Ontario (+8.6%).
+- The policy rate on its own says little about insolvencies. The correlation between the two is -0.24 with no lag and peaks at only +0.08, at a lag of 19 months. The same 0.25% policy rate came with both the highest insolvency rate in the data (451.8, in the 12 months to December 2009) and the lowest (228.9, in the 12 months to March 2021).
 
 ## Results from the first run (2026-12-20)
 
@@ -132,7 +125,7 @@ Contains information licensed under the Open Government Licence - Canada. Adapte
 - [x] Per-capita and 12-month rates
 - [x] Dashboard: time series, ranking, lag view
 - [x] Offline data file and a refresh script
-- [ ] Write the Findings section
+- [x] Write the Findings section
 - [ ] Deploy on Streamlit Community Cloud and link it above
 - [ ] Lag analysis on changes instead of levels (12-month change in the policy rate against year-over-year change in insolvencies)
 - [ ] Bankruptcies versus proposals: the mix over time and by province
